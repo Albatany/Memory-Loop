@@ -11,8 +11,8 @@ A source code for my own original game, a visual novel game kinda thing with the
 
 ### *Setiap hari yang sama, adalah caramu untuk tidak melupakan.*
 
-[![Bahasa](https://img.shields.io/badge/🇮🇩_Bahasa-Indonesia-red?style=for-the-badge)](README.md)
-[![Language](https://img.shields.io/badge/🇬🇧_Switch_to-English-blue?style=for-the-badge)](README.en.md)
+[![Bahasa](https://img.shields.io/badge/Indonesia-red?style=for-the-badge)](README.md)
+[![Language](https://img.shields.io/badge/English-blue?style=for-the-badge)](README.en.md)
 
 ![Unity](https://img.shields.io/badge/Unity-6000.4.0f1-000000?style=flat-square&logo=unity)
 ![Genre](https://img.shields.io/badge/Genre-2D_Pixel_Art_Narrative-8B5E3C?style=flat-square)
