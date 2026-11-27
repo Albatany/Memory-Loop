@@ -7,7 +7,7 @@ A source code for my own original game, a visual novel game kinda thing with the
 
 [Download source code disini! 👋](https://drive.google.com/file/d/1w-Y3Wjmb8MIVBdesMe1MyjM75DPAJzlK/view?usp=sharing)
 
-[Atau mainkan online! 🎮](https://acebreaker-cell.itch.io/memory-loop)
+[Atau mainkan online! 🎮](https://albatany.itch.io/memory-loop)
 
 ### *Setiap hari yang sama, adalah caramu untuk tidak melupakan.*
 
